@@ -1,0 +1,59 @@
+{
+  "name": "bc-app",
+  "version": "1.0.0",
+  "description": "Building Compliance Web App for Bibiani-Anhwiaso-Bekwai Municipal Assembly",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [
+    "building-compliance",
+    "ghana-building-code",
+    "gis",
+    "supabase"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/ssr": "^0.5.2",
+    "@supabase/supabase-js": "^2.76.0",
+    "@turf/turf": "^7.2.0",
+    "cesium": "^1.134.1",
+    "chart.js": "^4.5.1",
+    "jspdf": "^3.0.3",
+    "leaflet": "^1.9.4",
+    "leaflet-draw": "^1.0.4",
+    "leaflet-fullscreen": "^1.0.2",
+    "leaflet-geosearch": "^4.2.2",
+    "leaflet.coordinates": "^0.1.5",
+    "next": "^15.5.6",
+    "ol": "^10.6.1",
+    "olcs": "^2.22.1",
+    "papaparse": "^5.5.3",
+    "react": "^19.2.0",
+    "react-chartjs-2": "^5.3.0",
+    "react-dom": "^19.2.0",
+    "react-leaflet": "^5.0.0",
+    "shpjs": "^6.2.0",
+    "twilio": "^5.10.3",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.0",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@types/shpjs": "^3.4.7",
+    "@typescript-eslint/eslint-plugin": "^8.46.3",
+    "@typescript-eslint/parser": "^8.46.3",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^16.0.1",
+    "eslint-config-prettier": "^10.1.8",
+    "postcss": "^8.5.6",
+    "prettier": "^3.6.2",
+    "tailwindcss": "^3.4.18",
+    "typescript": "^5.9.3"
+  }
+}
